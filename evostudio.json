@@ -5,6 +5,54 @@
   "author": "TribalStudioz",
   "items": [
     {
+      "path": "maps/fll-bioglow-founders.map.json",
+      "kind": "map",
+      "name": "FLL BIOGLOW (Founders)",
+      "about": "FIRST LEGO League Challenge 2026-27 on the full table, with the empty strips beside the mat.",
+      "version": "29b21029ccebe7dd58ee09cf76de08f2635a28fd",
+      "size": 525
+    },
+    {
+      "path": "maps/robosport-2026.map.json",
+      "kind": "map",
+      "name": "WRO 2026 RoboSports",
+      "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+      "version": "236550e881afb69c4da932e49825f6e217699432",
+      "size": 577
+    },
+    {
+      "path": "maps/tribalstudioz-basic.map.json",
+      "kind": "map",
+      "name": "Basic Robotics Playfield",
+      "about": "TribalStudioz practice mat: line following, a 25 cm grid and colour squares.",
+      "version": "898850d9b5a012b6b90825c1973ed725ee8504e0",
+      "size": 492
+    },
+    {
+      "path": "maps/wro2026-elementary.map.json",
+      "kind": "map",
+      "name": "WRO 2026 Elementary",
+      "about": "RoboMission Elementary \"Robot Rockstars\".",
+      "version": "0359311d2884870eec0f97577d086d25023eedfb",
+      "size": 429
+    },
+    {
+      "path": "maps/wro2026-junior.map.json",
+      "kind": "map",
+      "name": "WRO 2026 Junior",
+      "about": "RoboMission Junior \"Heritage Heroes\".",
+      "version": "d6c94a84e743b46f5d5728f41ab77578da0ddfd8",
+      "size": 403
+    },
+    {
+      "path": "maps/wro2026-senior.map.json",
+      "kind": "map",
+      "name": "WRO 2026 Senior",
+      "about": "RoboMission Senior \"Mosaic Masters\".",
+      "version": "38004903b2249f0e694dcf10967411bbaeeadba9",
+      "size": 400
+    },
+    {
       "path": "missions/bay-delivery.mission.json",
       "kind": "mission",
       "name": "Bay delivery",

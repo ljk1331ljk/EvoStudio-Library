@@ -1,0 +1,19 @@
+{
+  "evostudioMap": 1,
+  "id": "tribalstudioz-basic",
+  "name": "Basic Robotics Playfield",
+  "about": "TribalStudioz practice mat: line following, a 25 cm grid and colour squares.",
+  "w": 240,
+  "h": 115,
+  "image": "tribalstudioz-basic.jpg",
+  "start": {
+    "x": 107.5,
+    "y": 57.5,
+    "heading": 0
+  },
+  "info": {
+    "name": "Basic Robotics Playfield",
+    "about": "TribalStudioz practice mat: line following, a 25 cm grid and colour squares.",
+    "author": "TribalStudioz"
+  }
+}

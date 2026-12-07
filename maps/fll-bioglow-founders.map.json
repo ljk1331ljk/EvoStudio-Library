@@ -1,0 +1,19 @@
+{
+  "evostudioMap": 1,
+  "id": "fll-bioglow-founders",
+  "name": "FLL BIOGLOW (Founders)",
+  "about": "FIRST LEGO League Challenge 2026-27 on the full table, with the empty strips beside the mat.",
+  "w": 236.2,
+  "h": 114.3,
+  "image": "fll-bioglow-founders.jpg",
+  "start": {
+    "x": 34,
+    "y": 16,
+    "heading": 0
+  },
+  "info": {
+    "name": "FLL BIOGLOW (Founders)",
+    "about": "FIRST LEGO League Challenge 2026-27 on the full table, with the empty strips beside the mat.",
+    "author": "FIRST LEGO League"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "evostudioMap": 1,
+  "id": "wro2026-senior",
+  "name": "WRO 2026 Senior",
+  "about": "RoboMission Senior \"Mosaic Masters\".",
+  "w": 236.2,
+  "h": 114.3,
+  "image": "wro2026-senior.jpg",
+  "start": {
+    "x": 18,
+    "y": 19,
+    "heading": 0
+  },
+  "info": {
+    "name": "WRO 2026 Senior",
+    "about": "RoboMission Senior \"Mosaic Masters\".",
+    "author": "WRO (World Robot Olympiad)"
+  }
+}

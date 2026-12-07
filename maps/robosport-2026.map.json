@@ -1,0 +1,28 @@
+{
+  "evostudioMap": 1,
+  "id": "robosport-2026",
+  "name": "WRO 2026 RoboSports",
+  "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+  "w": 236.2,
+  "h": 114.3,
+  "image": "robosport-2026.png",
+  "start": {
+    "x": 10,
+    "y": 92,
+    "heading": 90
+  },
+  "boxes": [
+    {
+      "x": 40,
+      "y": 56.3,
+      "w": 156.2,
+      "h": 1.7,
+      "height": 5
+    }
+  ],
+  "info": {
+    "name": "WRO 2026 RoboSports",
+    "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+    "author": "WRO (World Robot Olympiad)"
+  }
+}
