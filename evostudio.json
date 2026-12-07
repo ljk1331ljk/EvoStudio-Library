@@ -1,0 +1,66 @@
+{
+  "evostudioLibrary": 1,
+  "name": "EvoStudio library",
+  "about": "The default robots, playfields and missions of EvoStudio.",
+  "author": "TribalStudioz",
+  "items": [
+    {
+      "path": "missions/bay-delivery.mission.json",
+      "kind": "mission",
+      "name": "Bay delivery",
+      "about": "Take each block from its big square to the bay of its colour at the side of the mat, then park in the start square.",
+      "level": "Hard",
+      "mat": "tribalstudioz-basic",
+      "version": "e8bd28817d0204b0aeeba53e13508f217b83f460",
+      "size": 28538
+    },
+    {
+      "path": "missions/colour-sort.mission.json",
+      "kind": "mission",
+      "name": "Colour sort",
+      "about": "Four blocks around the start square. Push each onto the big square of its colour.",
+      "level": "Medium",
+      "mat": "tribalstudioz-basic",
+      "version": "ba9a9e547d00f209e96212116cfa4cb67d96a29f",
+      "size": 28368
+    },
+    {
+      "path": "missions/obstacle-run.mission.json",
+      "kind": "mission",
+      "name": "Obstacle run",
+      "about": "Visit the bays on both sides and come back, without moving the black, white, pink and magenta blocks.",
+      "level": "Medium",
+      "mat": "tribalstudioz-basic",
+      "version": "5051d128a9ec65a0f40a57567689d0669b641845",
+      "size": 30414
+    },
+    {
+      "path": "missions/push-red.mission.json",
+      "kind": "mission",
+      "name": "Push to red",
+      "about": "Push the red block fully onto the red square, then drive back to the start square.",
+      "level": "Easy",
+      "mat": "tribalstudioz-basic",
+      "version": "b7fbc45b49abbe45fe866a29ede2fec747c12558",
+      "size": 6114
+    },
+    {
+      "path": "robots/basic-model.robot.json",
+      "kind": "robot",
+      "name": "Basic model",
+      "about": "A ready-made SPIKE Prime driving base with two colour sensors at the front.",
+      "hw": "spike",
+      "version": "43b35fce9cc0902a4bc87f0d2344968c3b7e75a1",
+      "size": 223085
+    },
+    {
+      "path": "robots/ev3-basic-model.robot.json",
+      "kind": "robot",
+      "name": "EV3 Basic model",
+      "about": "A ready-made EV3 driving base with a colour sensor.",
+      "hw": "ev3",
+      "version": "09b284c743f4a653e35257a171b0da735b7d2861",
+      "size": 190941
+    }
+  ]
+}
