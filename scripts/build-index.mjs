@@ -37,6 +37,7 @@ for (const full of walk(root)) {
     path: rel, kind, name: s(info.name, 80) || s(d.name, 80) || s(d.map?.name, 80) || title(rel),
     ...(s(info.about, 400) ? { about: s(info.about, 400) } : {}),
     ...(LEVELS.includes(info.level) ? { level: info.level } : {}),
+    ...(s(info.group ?? d.group, 40) ? { group: s(info.group ?? d.group, 40) } : {}),
     ...(s(info.hw, 20) ? { hw: s(info.hw, 20) } : {}),
     ...(typeof d.mat === 'string' && !d.map ? { mat: d.mat } : {}),
     version: crypto.createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex'), // git's blob id
@@ -44,7 +45,9 @@ for (const full of walk(root)) {
   });
 }
 items.sort((a, b) => a.path.localeCompare(b.path));
-const index = { evostudioLibrary: 1, name: old.name || path.basename(root), about: old.about || '', author: old.author || '', items };
+// groups: the order of the headers items are listed under (kept from the old evostudio.json; edit it there).
+const groups = Array.isArray(old.groups) ? old.groups.filter((g) => typeof g === 'string' && g.trim()) : [];
+const index = { evostudioLibrary: 1, name: old.name || path.basename(root), about: old.about || '', author: old.author || '', ...(groups.length ? { groups } : {}), items };
 fs.writeFileSync(file, JSON.stringify(index, null, 2) + '\n');
 console.log(`evostudio.json: ${items.length} items`);
 for (const p of problems) console.warn(`skipped ${p}`);

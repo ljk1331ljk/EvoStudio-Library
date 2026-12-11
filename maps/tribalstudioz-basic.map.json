@@ -3,6 +3,7 @@
   "id": "tribalstudioz-basic",
   "name": "Basic Robotics Playfield",
   "about": "TribalStudioz practice mat: line following, a 25 cm grid and colour squares.",
+  "group": "Practice",
   "w": 240,
   "h": 115,
   "image": "tribalstudioz-basic.jpg",

@@ -3,6 +3,7 @@
   "id": "robosport-2026",
   "name": "WRO 2026 RoboSports",
   "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+  "group": "WRO",
   "w": 236.2,
   "h": 114.3,
   "image": "robosport-2026.png",

@@ -3,6 +3,7 @@
   "id": "wro2026-elementary",
   "name": "WRO 2026 Elementary",
   "about": "RoboMission Elementary \"Robot Rockstars\".",
+  "group": "WRO",
   "w": 236.2,
   "h": 114.3,
   "image": "wro2026-elementary.jpg",

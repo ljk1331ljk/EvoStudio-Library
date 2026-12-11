@@ -3,54 +3,68 @@
   "name": "EvoStudio library",
   "about": "The default robots, playfields and missions of EvoStudio.",
   "author": "TribalStudioz",
+  "groups": [
+    "Practice",
+    "WRO",
+    "FLL",
+    "Basic",
+    "Intermediate",
+    "Advanced"
+  ],
   "items": [
     {
       "path": "maps/fll-bioglow-founders.map.json",
       "kind": "map",
       "name": "FLL BIOGLOW (Founders)",
       "about": "FIRST LEGO League Challenge 2026-27 on the full table, with the empty strips beside the mat.",
-      "version": "29b21029ccebe7dd58ee09cf76de08f2635a28fd",
-      "size": 525
+      "group": "FLL",
+      "version": "569957683a8a771002e9074ea69192f5dac94c56",
+      "size": 543
     },
     {
       "path": "maps/robosport-2026.map.json",
       "kind": "map",
       "name": "WRO 2026 RoboSports",
       "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
-      "version": "236550e881afb69c4da932e49825f6e217699432",
-      "size": 577
+      "group": "WRO",
+      "version": "62b33efc10baf58306fefc661a5d3830b387c951",
+      "size": 595
     },
     {
       "path": "maps/tribalstudioz-basic.map.json",
       "kind": "map",
       "name": "Basic Robotics Playfield",
       "about": "TribalStudioz practice mat: line following, a 25 cm grid and colour squares.",
-      "version": "898850d9b5a012b6b90825c1973ed725ee8504e0",
-      "size": 492
+      "group": "Practice",
+      "version": "6e9e5d0ec3a2637d1dd5d7984643f24d74033261",
+      "size": 515
     },
     {
       "path": "maps/wro2026-elementary.map.json",
       "kind": "map",
       "name": "WRO 2026 Elementary",
       "about": "RoboMission Elementary \"Robot Rockstars\".",
-      "version": "0359311d2884870eec0f97577d086d25023eedfb",
-      "size": 429
+      "group": "WRO",
+      "version": "d78aae2552d83855784c6ab111b9bcea128dadcd",
+      "size": 447
     },
     {
       "path": "maps/wro2026-junior.map.json",
       "kind": "map",
       "name": "WRO 2026 Junior",
       "about": "RoboMission Junior \"Heritage Heroes\".",
-      "version": "d6c94a84e743b46f5d5728f41ab77578da0ddfd8",
-      "size": 403
+      "group": "WRO",
+      "version": "b1a6168e2ae04b0bb1af7e9bf58514eff33837a2",
+      "size": 421
     },
     {
       "path": "maps/wro2026-senior.map.json",
       "kind": "map",
       "name": "WRO 2026 Senior",
       "about": "RoboMission Senior \"Mosaic Masters\".",
-      "version": "38004903b2249f0e694dcf10967411bbaeeadba9",
-      "size": 400
+      "group": "WRO",
+      "version": "b4869daba854903145f754abbefd14259c75114f",
+      "size": 418
     },
     {
       "path": "missions/bay-delivery.mission.json",
@@ -58,9 +72,10 @@
       "name": "Bay delivery",
       "about": "Take each block from its big square to the bay of its colour at the side of the mat, then park in the start square.",
       "level": "Hard",
+      "group": "Advanced",
       "mat": "tribalstudioz-basic",
-      "version": "e8bd28817d0204b0aeeba53e13508f217b83f460",
-      "size": 28538
+      "version": "3581bcbba788e9a3b2456801a9141fe283031f0a",
+      "size": 28557
     },
     {
       "path": "missions/colour-sort.mission.json",
@@ -68,9 +83,10 @@
       "name": "Colour sort",
       "about": "Four blocks around the start square. Push each onto the big square of its colour.",
       "level": "Medium",
+      "group": "Intermediate",
       "mat": "tribalstudioz-basic",
-      "version": "ba9a9e547d00f209e96212116cfa4cb67d96a29f",
-      "size": 28368
+      "version": "1aa8b61c447fe3ebd561d44e13cd4b68428c0172",
+      "size": 28391
     },
     {
       "path": "missions/obstacle-run.mission.json",
@@ -78,9 +94,10 @@
       "name": "Obstacle run",
       "about": "Visit the bays on both sides and come back, without moving the black, white, pink and magenta blocks.",
       "level": "Medium",
+      "group": "Intermediate",
       "mat": "tribalstudioz-basic",
-      "version": "5051d128a9ec65a0f40a57567689d0669b641845",
-      "size": 30414
+      "version": "1f4f4585b8de90b3eae475f35976694263787f54",
+      "size": 30437
     },
     {
       "path": "missions/push-red.mission.json",
@@ -88,9 +105,10 @@
       "name": "Push to red",
       "about": "Push the red block fully onto the red square, then drive back to the start square.",
       "level": "Easy",
+      "group": "Basic",
       "mat": "tribalstudioz-basic",
-      "version": "b7fbc45b49abbe45fe866a29ede2fec747c12558",
-      "size": 6114
+      "version": "ba500efccd7f59fcaec085e0d15d249af55035c7",
+      "size": 6130
     },
     {
       "path": "robots/basic-model.robot.json",
