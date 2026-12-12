@@ -200,8 +200,8 @@ const mission = { timeLimit: 150, objectives: [
   { id: 'm10-spider', type: 'stay', name: 'M10: spider habitat not moved', points: 10, when: 'end', whole: false, prop: 'm10-spider' },
   { id: 'm10-snail', type: 'stay', name: 'M10: snail habitat not moved', points: 10, when: 'end', whole: false, prop: 'm10-snail' },
 ] };
-const info = { name: 'FLL BIOGLOW mission models', group: 'FLL', author: 'TribalStudioz',
-  about: 'All 15 mission models at their official places, as simplified shapes. The ant, the leaves and katydid, and the spider and snail habitats can be moved; the other models are solid and do not work yet. Scored: M06 and M10.' };
+const info = { name: 'FLL BIOGLOW (simple, loads faster)', group: 'FLL', author: 'TribalStudioz',
+  about: 'Loads and runs faster: choose this one on a tablet or a slower computer. All 15 mission models at their official places, as simplified shapes. The ant, the leaves and katydid, and the spider and snail habitats can be moved; the other models are solid and do not work yet. Scored: M06 and M10.' };
 const data = { evostudioPlayfield: 1, exported: { app: 'EvoIDE', at: '2026-12-12T00:00:00.000Z' }, info, mat: 'fll-bioglow-founders', start: { x: 34, y: 16, heading: 0 }, objects, mission };
 const file = path.join(root, 'missions', 'fll-bioglow-models.mission.json');
 fs.writeFileSync(file, JSON.stringify(data));
