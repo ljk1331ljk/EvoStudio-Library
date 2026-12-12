@@ -89,6 +89,16 @@
       "size": 28391
     },
     {
+      "path": "missions/fll-bioglow-models.mission.json",
+      "kind": "mission",
+      "name": "FLL BIOGLOW mission models",
+      "about": "All 15 mission models at their official places, as simplified shapes. The ant, the leaves and katydid, and the spider and snail habitats can be moved; the other models are solid and do not work yet. Scored: M06 and M10.",
+      "group": "FLL",
+      "mat": "fll-bioglow-founders",
+      "version": "61640bc5c4a893b33a5ad9586cbb287c1d0610bf",
+      "size": 80627
+    },
+    {
       "path": "missions/obstacle-run.mission.json",
       "kind": "mission",
       "name": "Obstacle run",
