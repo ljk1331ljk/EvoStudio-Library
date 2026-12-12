@@ -89,6 +89,26 @@
       "size": 28391
     },
     {
+      "path": "missions/fll-bioglow-lego.mission.json",
+      "kind": "mission",
+      "name": "FLL BIOGLOW (detailed LEGO models)",
+      "about": "Full detail, so it loads slower: on a tablet or a slower computer choose the simple version. All 15 mission models as LEGO models by Komurobo (komurobo.com), at their official starting places. The ant, leaves, katydid and the two habitats can be moved; the rest is solid and its mechanisms do not work yet. Scored: M06 and M10.",
+      "group": "FLL",
+      "mat": "fll-bioglow-founders",
+      "version": "d536ec748a1749c42011d62da3c5167f463b6799",
+      "size": 1532063
+    },
+    {
+      "path": "missions/fll-bioglow-models.mission.json",
+      "kind": "mission",
+      "name": "FLL BIOGLOW (simple, loads faster)",
+      "about": "Loads and runs faster: choose this one on a tablet or a slower computer. All 15 mission models at their official places, as simplified shapes. The ant, the leaves and katydid, and the spider and snail habitats can be moved; the other models are solid and do not work yet. Scored: M06 and M10.",
+      "group": "FLL",
+      "mat": "fll-bioglow-founders",
+      "version": "08ac81985cb17797ceda74c885be455c5769891a",
+      "size": 80708
+    },
+    {
       "path": "missions/obstacle-run.mission.json",
       "kind": "mission",
       "name": "Obstacle run",
