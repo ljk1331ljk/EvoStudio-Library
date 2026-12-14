@@ -147,6 +147,15 @@
       "hw": "ev3",
       "version": "09b284c743f4a653e35257a171b0da735b7d2861",
       "size": 190941
+    },
+    {
+      "path": "robots/fll-basic-model.robot.json",
+      "kind": "robot",
+      "name": "FLL Basic Model",
+      "about": "A ready-made SPIKE Prime robot for FLL: two drive motors, two attachment motors with gears on top, and two colour sensors facing down.",
+      "hw": "spike",
+      "version": "b3e2629dceb753b060e26cee99e0bba0b000a7e6",
+      "size": 345455
     }
   ]
 }
