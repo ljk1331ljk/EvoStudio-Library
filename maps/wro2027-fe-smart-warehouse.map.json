@@ -1,0 +1,20 @@
+{
+  "evostudioMap": 1,
+  "id": "wro2027-fe-smart-warehouse",
+  "name": "WRO 2027 Future Engineers: Smart Warehouse",
+  "about": "Future Engineers 2027 game mat (Senior and Advanced).",
+  "group": "WRO",
+  "w": 236.2,
+  "h": 228.6,
+  "image": "wro2027-fe-smart-warehouse.jpg",
+  "start": {
+    "x": 44.9,
+    "y": 14,
+    "heading": 0
+  },
+  "info": {
+    "name": "WRO 2027 Future Engineers: Smart Warehouse",
+    "about": "Future Engineers 2027 game mat.",
+    "author": "WRO (World Robot Olympiad)"
+  }
+}

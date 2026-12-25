@@ -21,6 +21,22 @@ function* walk(dir) {
   }
 }
 
+
+// Mission files may use every option of the simulator's missions (see README, "Mission format"). A check that the
+// names they use exist, so a typo does not silently break a rule.
+function checkMission(d) {
+  const out = [], uids = new Set((d.objects || []).map((o) => o.uid)), ids = new Set((d.mission.objectives || []).map((o) => o.id));
+  const groups = d.mission.random?.groups || [], gids = new Set(groups.map((g) => g.id));
+  const spotOk = (k) => uids.has(k) || gids.has(k) || /^[^:]+:\d+$/.test(k) && gids.has(k.split(':')[0]);
+  for (const o of d.mission.objectives || []) {
+    for (const u of [o.prop, o.target, ...(o.any || [])].filter(Boolean)) if (!uids.has(u)) out.push(`objective "${o.id}" names an unknown prop "${u}"`);
+    for (const n of o.needs || []) if (!ids.has(n)) out.push(`objective "${o.id}" needs an unknown objective "${n}"`);
+    if (o.if?.prop && !spotOk(o.if.prop)) out.push(`objective "${o.id}": "if" names "${o.if.prop}", which is neither a prop nor a random group`);
+  }
+  for (const g of groups) for (const u of g.props || []) if (!uids.has(u)) out.push(`random group "${g.id}" names an unknown prop "${u}"`);
+  return out;
+}
+
 const file = path.join(root, 'evostudio.json');
 const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
 const items = [], problems = [];
@@ -33,6 +49,7 @@ for (const full of walk(root)) {
   const info = d.info || {};
   const ok = kind === 'robot' ? d.functional && d.simulation : kind === 'map' ? d.evostudioMap === 1 : d.evostudioPlayfield === 1 && Array.isArray(d.objects) && (kind !== 'mission' || d.mission?.objectives?.length);
   if (!ok) { problems.push(`${rel}: not an EvoStudio ${kind} file`); continue; }
+  if (kind === 'mission') for (const p of checkMission(d)) problems.push(`${rel}: ${p}`);
   items.push({
     path: rel, kind, name: s(info.name, 80) || s(d.name, 80) || s(d.map?.name, 80) || title(rel),
     ...(s(info.about, 400) ? { about: s(info.about, 400) } : {}),
