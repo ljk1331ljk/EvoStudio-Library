@@ -67,6 +67,15 @@
       "size": 418
     },
     {
+      "path": "maps/wro2027-fe-smart-warehouse.map.json",
+      "kind": "map",
+      "name": "WRO 2027 Future Engineers: Smart Warehouse",
+      "about": "Future Engineers 2027 game mat.",
+      "group": "WRO",
+      "version": "da6aa0e7394111ee75ae1f16002979a7d5781087",
+      "size": 506
+    },
+    {
       "path": "missions/bay-delivery.mission.json",
       "kind": "mission",
       "name": "Bay delivery",
@@ -109,6 +118,76 @@
       "mat": "tribalstudioz-basic",
       "version": "ba500efccd7f59fcaec085e0d15d249af55035c7",
       "size": 6130
+    },
+    {
+      "path": "missions/wro2026-elementary.mission.json",
+      "kind": "mission",
+      "name": "WRO 2026 Elementary: Robot Rockstars",
+      "about": "RoboMission Elementary. Black, white, yellow and blue notes are drawn onto the four light-green squares; the red and green notes, the truck instruments, clef, speakers and amplifier stand as in the rules. Rules scoring (max 255); \"upright\" is not checked, and the positions of the clef, amplifier and speakers are read off the mat. Props are LEGO models whose size, colours and bricks follow the buil",
+      "group": "WRO",
+      "mat": "wro2026-elementary",
+      "version": "dcfdc2bd88770d6e68859b28ccaf6508489b5cb8",
+      "size": 21284
+    },
+    {
+      "path": "missions/wro2026-junior.mission.json",
+      "kind": "mission",
+      "name": "WRO 2026 Junior: Heritage Heroes",
+      "about": "RoboMission Junior. Four of the five artefacts are drawn onto the black squares and the ten dirt particles onto the cobblestone strip. Scoring follows the rules (max 230); \"upright\" is not checked. Barrier and parrot positions are read off the mat, props are LEGO-brick models.",
+      "group": "WRO",
+      "mat": "wro2026-junior",
+      "version": "22d96cfac807554497bf9082f8859f580c8e870e",
+      "size": 30752
+    },
+    {
+      "path": "missions/wro2026-senior.mission.json",
+      "kind": "mission",
+      "name": "WRO 2026 Senior: Mosaic Masters",
+      "about": "RoboMission Senior. The mosaic pattern (12 cells, four colours) and the 40 cement elements (stackable, inside their coloured storage areas) are drawn. Scoring follows the rules (max 233). The frame outline is approximate (4 x 3 cells), the fourth barrier's position is estimated, props are LEGO-brick models.",
+      "group": "WRO",
+      "mat": "wro2026-senior",
+      "version": "77ce8f247d34500aaf0878e2de016bcebb9a1d19",
+      "size": 97237
+    },
+    {
+      "path": "missions/wro2027-fe-advanced-1-route-replanning.mission.json",
+      "kind": "mission",
+      "name": "WRO 2027 Future Engineers Advanced 1: Route Replanning",
+      "about": "Order picking with two blocked aisles (four maintenance cones) and a drawn starting charging station. Scoring follows the rules except the 50-point surprise rule and the \"repair\" halving; \"box upright\" is not checked, and the dot-card layout and cone squares are read off the mat.",
+      "group": "WRO",
+      "mat": "wro2027-fe-smart-warehouse",
+      "version": "0fca70c2d07171d36ece2a3bafc1832276de578f",
+      "size": 26232
+    },
+    {
+      "path": "missions/wro2027-fe-advanced-2-product-classification.mission.json",
+      "kind": "mission",
+      "name": "WRO 2027 Future Engineers Advanced 2: Product Classification",
+      "about": "Four boxes on the workbench each hold one of six products (drawn), three empty boxes sit on the racks (one per row), two aisles are blocked. Blocks go to rack units 1-3, cylinders to 4-6, pyramids to 7-9. Scoring follows the rules except the 50-point surprise rule and the \"repair\" halving; \"box upright\" is not checked, and the dot-card layout and cone squares are read off the mat.",
+      "group": "WRO",
+      "mat": "wro2027-fe-smart-warehouse",
+      "version": "bf92862f315a90119f6fdd268d3e535a1cfc284f",
+      "size": 32165
+    },
+    {
+      "path": "missions/wro2027-fe-senior-1-rack-clearance.mission.json",
+      "kind": "mission",
+      "name": "WRO 2027 Future Engineers Senior 1: Rack Clearance",
+      "about": "Five of the nine rack units are drawn and get a box on the middle level. Scoring follows the rules except the 50-point surprise rule and the \"repair\" halving; \"box upright\" is not checked, and the dot-card layout and cone squares are read off the mat.",
+      "group": "WRO",
+      "mat": "wro2027-fe-smart-warehouse",
+      "version": "c02ffe385c05459067abc4efbe2f9705a1391a2d",
+      "size": 13003
+    },
+    {
+      "path": "missions/wro2027-fe-senior-2-order-picking.mission.json",
+      "kind": "mission",
+      "name": "WRO 2027 Future Engineers Senior 2: Order Picking",
+      "about": "Nine boxes, one on every rack unit; five of the nine dot cards are drawn into the order list areas and name the boxes to collect. Scoring follows the rules except the 50-point surprise rule and the \"repair\" halving; \"box upright\" is not checked, and the dot-card layout and cone squares are read off the mat.",
+      "group": "WRO",
+      "mat": "wro2027-fe-smart-warehouse",
+      "version": "901d679e922467d6e2fde70344ba6490283dc89b",
+      "size": 23870
     },
     {
       "path": "robots/basic-model.robot.json",
