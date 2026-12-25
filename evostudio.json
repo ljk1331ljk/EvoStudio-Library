@@ -160,6 +160,16 @@
       "size": 30752
     },
     {
+      "path": "missions/wro2026-robosports-double-tennis.mission.json",
+      "kind": "mission",
+      "name": "WRO 2026 RoboSports: Double Tennis",
+      "about": "Nine orange and two purple ping pong balls. Four orange balls sit on your half (location A or B on each black line), the purple ball on the free location of one line, mirrored on the opponent half by rotation, and one orange ball lies on the barrier. Orange counts +1 and purple -2 on a half; lowest wins. Practice score: send the five orange balls over, keep the purple ball home, and avoid the viol",
+      "group": "WRO",
+      "mat": "robosport-2026",
+      "version": "ebde623bdeb69243e75ca72884aa910c562096bd",
+      "size": 33679
+    },
+    {
       "path": "missions/wro2026-senior.mission.json",
       "kind": "mission",
       "name": "WRO 2026 Senior: Mosaic Masters",
