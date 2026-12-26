@@ -2,7 +2,7 @@
   "evostudioMap": 1,
   "id": "robosport-2026",
   "name": "WRO 2026 RoboSports",
-  "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+  "about": "Double Tennis field with the centre barrier and the two 300 x 563 x 50 mm ramps (a wedge rising towards the centre line; its last 50 mm is the red buffer zone).",
   "group": "WRO",
   "w": 236.2,
   "h": 114.3,
@@ -21,9 +21,27 @@
       "height": 5
     }
   ],
+  "ramps": [
+    {
+      "x": 88.1,
+      "y": 0,
+      "w": 30,
+      "h": 56.3,
+      "height": 5,
+      "from": "left"
+    },
+    {
+      "x": 118.1,
+      "y": 58,
+      "w": 30,
+      "h": 56.3,
+      "height": 5,
+      "from": "right"
+    }
+  ],
   "info": {
     "name": "WRO 2026 RoboSports",
-    "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+    "about": "Double Tennis field with the centre barrier and the two 300 x 563 x 50 mm ramps (a wedge rising towards the centre line; its last 50 mm is the red buffer zone).",
     "author": "WRO (World Robot Olympiad)"
   }
 }

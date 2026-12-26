@@ -60,7 +60,7 @@ const mission = {
 const file = {
   evostudioPlayfield: 1, exported: { app: 'EvoIDE', at: new Date().toISOString() },
   info: { name: 'WRO 2026 RoboSports: Double Tennis', group: 'WRO', author: 'WRO (World Robot Olympiad) rules and mat; props built for EvoStudio',
-    about: 'Nine orange and two purple ping pong balls. Four orange balls sit on your half (location A or B on each black line), the purple ball on the free location of one line, mirrored on the opponent half by rotation, and one orange ball lies on the barrier. Orange counts +1 and purple -2 on a half; lowest wins. Practice score: send the five orange balls over, keep the purple ball home, and avoid the violations. The opponent robots, the ramps\' slope and the 1 to 2 minute random match length are not simulated.' },
+    about: 'Nine orange and two purple ping pong balls. Four orange balls sit on your half (location A or B on each black line), the purple ball on the free location of one line, mirrored on the opponent half by rotation, and one orange ball lies on the barrier. Orange counts +1 and purple -2 on a half; lowest wins. Practice score: send the five orange balls over, keep the purple ball home, and avoid the violations. The balls roll, bounce and fly off the ramps\' lip like real ping pong balls; the opponent robots and the 1 to 2 minute random match length are not simulated.' },
   mat: 'robosport-2026', start: { x: 10.1, y: 92.3, heading: 90 }, objects, mission,
 };
 fs.writeFileSync(path.join(root, 'missions', 'wro2026-robosports-double-tennis.mission.json'), JSON.stringify(file));

@@ -25,10 +25,10 @@
       "path": "maps/robosport-2026.map.json",
       "kind": "map",
       "name": "WRO 2026 RoboSports",
-      "about": "Double Tennis field with the centre barrier. Ramps are flat here.",
+      "about": "Double Tennis field with the centre barrier and the two 300 x 563 x 50 mm ramps (a wedge rising towards the centre line; its last 50 mm is the red buffer zone).",
       "group": "WRO",
-      "version": "62b33efc10baf58306fefc661a5d3830b387c951",
-      "size": 595
+      "version": "fc9b5864d7f4bcb35bc977018f130e7a302d7efd",
+      "size": 1037
     },
     {
       "path": "maps/tribalstudioz-basic.map.json",
@@ -166,8 +166,8 @@
       "about": "Nine orange and two purple ping pong balls. Four orange balls sit on your half (location A or B on each black line), the purple ball on the free location of one line, mirrored on the opponent half by rotation, and one orange ball lies on the barrier. Orange counts +1 and purple -2 on a half; lowest wins. Practice score: send the five orange balls over, keep the purple ball home, and avoid the viol",
       "group": "WRO",
       "mat": "robosport-2026",
-      "version": "ebde623bdeb69243e75ca72884aa910c562096bd",
-      "size": 33679
+      "version": "87516a007adb331c970a8cf8eceb06e5a5833546",
+      "size": 33738
     },
     {
       "path": "missions/wro2026-senior.mission.json",
